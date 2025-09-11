@@ -1,0 +1,19 @@
+.container{
+    display:grid;
+    grid-template-columns: 1fr 2fr 3fr;
+    
+}
+.container > div {
+    background-color: darkturquoise;
+}
+.one {
+    
+    padding:50px;
+    margin:100px;
+    border:5px solid black;
+}
+.two {
+    padding:100px;
+    margin:50px;
+    border:10px dashed blue;
+}

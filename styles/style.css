@@ -17,3 +17,42 @@
     margin:50px;
     border:10px dashed blue;
 }
+.three {
+    padding: 5px;
+    margin: 5px;
+    border: 20px solid green;
+}
+
+.four {
+    padding: 200px;
+    margin: 200px;
+    border:5px dashed yellow;
+}
+
+.five {
+    padding: 2px;
+    margin: 2px;
+    border: 200px solid blueviolet;
+}
+
+.six {
+    padding: 250px;
+    margin: 300px;
+    border:15px dashed red;
+}
+
+.left {
+    position: sticky;
+    top:20px;
+}
+.right {
+    position: relative;
+    left: 500px;
+    top: -20px;
+}
+.up {
+    position:static;
+}
+.down {
+    position:absolute;
+}
